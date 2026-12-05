@@ -7,10 +7,9 @@
 
 
 ‎ 
- <table></table>
+ <table>
+  <tr>
 <td align="center">
       <img src="https://pixelsafari.neocities.org/dividers/piano.gif" alt="Top Banner GIF" width="150" /> <br>
       
-| Box Heading | 
-| :--- |
-|<p align="center"> $\color{#eddae3}{\text{hi}}$|
+<p align="center"> $\color{#eddae3}{\text{hi}}$
