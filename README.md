@@ -1,6 +1,6 @@
-<p align="center"> ╰────────────────────────────────────────╮ </p>
-<img width="1840" height="1080" alt="image" src="https://postimg.cc/RJw5sYvZ" />
-<p align="center"> ╰────────────────────────────────────────╮ </p>
+<p align="center">  </p>
+<img width="900" height="900" alt="image" src="https://files.catbox.moe/i0x7f9.png" />
+<p align="center">  </p>
 
 
 ***
