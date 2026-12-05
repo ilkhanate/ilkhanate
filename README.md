@@ -11,4 +11,4 @@
 
 | Box Heading | 
 | :--- |
-|<p align="center"> $\color{#eddae3}{\text{кєrσ}}$|
+|<p align="center"> $\color{#eddae3}{\text{hi}}$|
