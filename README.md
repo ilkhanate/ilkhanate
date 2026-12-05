@@ -6,5 +6,4 @@
 ***
 
 
-‎ ‎ ‎ ‎ ‎  
-ㅤ[ata](https://lcbsinner6.atabook.org/)‎‎‎‎‎‎
+‎ 
