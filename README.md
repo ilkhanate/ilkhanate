@@ -12,4 +12,4 @@
 <td align="center">
       <img src="https://pixelsafari.neocities.org/dividers/piano.gif" alt="Top Banner GIF" /> <br>
       
-<p align="center"> $\color{#eddae3}{\text{hi}}$
+<p align="center"> $\color{#9cccd9}{\text{**QUANTA**}}$
