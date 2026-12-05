@@ -10,6 +10,6 @@
  <table>
   <tr>
 <td align="center">
-      <img src="https://pixelsafari.neocities.org/dividers/piano.gif" alt="Top Banner GIF" width="650" /> <br>
+      <img src="https://pixelsafari.neocities.org/dividers/piano.gif" alt="Top Banner GIF" /> <br>
       
 <p align="center"> $\color{#eddae3}{\text{hi}}$
